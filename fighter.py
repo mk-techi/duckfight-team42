@@ -177,7 +177,7 @@ def commander(g: G, obs, p: Params):
     return [vx, vy, wz]
 
 
-def compose(walker: Path, output: Path, p: Params, name: str = "team42"):
+def compose(walker: Path, output: Path, p: Params, name: str = "team42-never-freeze"):
     model = onnx.load(walker, load_external_data=True)
     onnx.external_data_helper.convert_model_from_external_data(model)
     shape = [d.dim_value for d in model.graph.input[0].type.tensor_type.shape.dim]
