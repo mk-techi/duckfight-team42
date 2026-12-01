@@ -1,0 +1,1512 @@
+{
+ "radius": 0.5,
+ "time_limit": 30.0,
+ "seeds": [
+  1,
+  2
+ ],
+ "summary": {
+  "rookie-starter vs rookie-starter": {
+   "W": 0,
+   "L": 0,
+   "D": 4,
+   "fault": 0
+  },
+  "rookie-starter vs kit-default": {
+   "W": 2,
+   "L": 0,
+   "D": 2,
+   "fault": 0
+  },
+  "rookie-starter vs kit-fast": {
+   "W": 3,
+   "L": 0,
+   "D": 1,
+   "fault": 0
+  },
+  "rookie-starter vs alpha+pressure": {
+   "W": 0,
+   "L": 0,
+   "D": 4,
+   "fault": 0
+  },
+  "rookie-starter vs hold": {
+   "W": 0,
+   "L": 2,
+   "D": 2,
+   "fault": 0
+  },
+  "a_rookie_port vs rookie-starter": {
+   "W": 0,
+   "L": 0,
+   "D": 4,
+   "fault": 0
+  },
+  "a_rookie_port vs kit-default": {
+   "W": 2,
+   "L": 1,
+   "D": 1,
+   "fault": 0
+  },
+  "a_rookie_port vs kit-fast": {
+   "W": 2,
+   "L": 2,
+   "D": 0,
+   "fault": 0
+  },
+  "a_rookie_port vs alpha+pressure": {
+   "W": 0,
+   "L": 0,
+   "D": 4,
+   "fault": 0
+  },
+  "a_rookie_port vs hold": {
+   "W": 0,
+   "L": 2,
+   "D": 2,
+   "fault": 0
+  },
+  "b_fastturn vs rookie-starter": {
+   "W": 0,
+   "L": 1,
+   "D": 3,
+   "fault": 0
+  },
+  "b_fastturn vs kit-default": {
+   "W": 2,
+   "L": 1,
+   "D": 1,
+   "fault": 0
+  },
+  "b_fastturn vs kit-fast": {
+   "W": 2,
+   "L": 1,
+   "D": 1,
+   "fault": 0
+  },
+  "b_fastturn vs alpha+pressure": {
+   "W": 0,
+   "L": 0,
+   "D": 4,
+   "fault": 0
+  },
+  "b_fastturn vs hold": {
+   "W": 0,
+   "L": 3,
+   "D": 1,
+   "fault": 0
+  },
+  "c_fast vs rookie-starter": {
+   "W": 2,
+   "L": 2,
+   "D": 0,
+   "fault": 0
+  },
+  "c_fast vs kit-default": {
+   "W": 2,
+   "L": 2,
+   "D": 0,
+   "fault": 0
+  },
+  "c_fast vs kit-fast": {
+   "W": 2,
+   "L": 1,
+   "D": 1,
+   "fault": 0
+  },
+  "c_fast vs alpha+pressure": {
+   "W": 3,
+   "L": 0,
+   "D": 1,
+   "fault": 0
+  },
+  "c_fast vs hold": {
+   "W": 0,
+   "L": 1,
+   "D": 3,
+   "fault": 0
+  },
+  "d_pushthrough vs rookie-starter": {
+   "W": 2,
+   "L": 1,
+   "D": 1,
+   "fault": 0
+  },
+  "d_pushthrough vs kit-default": {
+   "W": 2,
+   "L": 2,
+   "D": 0,
+   "fault": 0
+  },
+  "d_pushthrough vs kit-fast": {
+   "W": 2,
+   "L": 1,
+   "D": 1,
+   "fault": 0
+  },
+  "d_pushthrough vs alpha+pressure": {
+   "W": 3,
+   "L": 1,
+   "D": 0,
+   "fault": 0
+  },
+  "d_pushthrough vs hold": {
+   "W": 0,
+   "L": 1,
+   "D": 3,
+   "fault": 0
+  },
+  "e_flank vs rookie-starter": {
+   "W": 0,
+   "L": 1,
+   "D": 3,
+   "fault": 0
+  },
+  "e_flank vs kit-default": {
+   "W": 2,
+   "L": 0,
+   "D": 2,
+   "fault": 0
+  },
+  "e_flank vs kit-fast": {
+   "W": 3,
+   "L": 0,
+   "D": 1,
+   "fault": 0
+  },
+  "e_flank vs alpha+pressure": {
+   "W": 2,
+   "L": 1,
+   "D": 1,
+   "fault": 0
+  },
+  "e_flank vs hold": {
+   "W": 0,
+   "L": 0,
+   "D": 4,
+   "fault": 0
+  }
+ },
+ "bouts": [
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.255
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.255
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.205
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.205
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 10.81,
+   "contact_s": 2.9250000000000003
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 5.51,
+   "contact_s": 1.1500000000000001
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 6.265000000000001
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 6.045
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 6.305
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 8.7,
+   "contact_s": 4.045
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 6.5,
+   "contact_s": 1.3800000000000001
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 10.68,
+   "contact_s": 2.92
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.555
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 5.555
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.26
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.765
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 5.52,
+   "contact_s": 1.08
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 28.13
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 10.785
+  },
+  {
+   "fighter": "rookie-starter.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 6.09,
+   "contact_s": 1.885
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.255
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.255
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.205
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.205
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 10.81,
+   "contact_s": 2.9250000000000003
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 5.51,
+   "contact_s": 1.1500000000000001
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 29.795,
+   "contact_s": 6.375
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 7.055
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 25.915,
+   "contact_s": 6.405
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 7.325,
+   "contact_s": 3.095
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 6.485,
+   "contact_s": 1.3800000000000001
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 10.655,
+   "contact_s": 2.92
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.555
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 5.555
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.26
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 4.765
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 5.525,
+   "contact_s": 1.08
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 28.13
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 15.905000000000001
+  },
+  {
+   "fighter": "a_rookie_port.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 6.215,
+   "contact_s": 1.885
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 9.175
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 7.055
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 8.165000000000001
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 7.915,
+   "contact_s": 1.53
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 16.73,
+   "contact_s": 4.01
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 9.485
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 8.58,
+   "contact_s": 2.025
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 5.125,
+   "contact_s": 0.9
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 23.665,
+   "contact_s": 19.94
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 26.29
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 17.165,
+   "contact_s": 4.6000000000000005
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 28.605,
+   "contact_s": 8.31
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 7.405
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 6.98
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 8.305
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 6.905
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 3.79,
+   "contact_s": 0.685
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 8.07,
+   "contact_s": 2.6750000000000003
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 7.555,
+   "contact_s": 3.335
+  },
+  {
+   "fighter": "b_fastturn.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 25.015
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.34,
+   "contact_s": 1.8
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 22.22,
+   "contact_s": 5.63
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 11.44,
+   "contact_s": 1.87
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 2.465,
+   "contact_s": 0.36
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 14.33,
+   "contact_s": 4.0600000000000005
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 22.74,
+   "contact_s": 0.885
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 13.12,
+   "contact_s": 3.87
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 7.615,
+   "contact_s": 1.18
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 15.86,
+   "contact_s": 2.05
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 16.25,
+   "contact_s": 5.625
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 20.175
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.075,
+   "contact_s": 2.8850000000000002
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 16.11,
+   "contact_s": 3.5700000000000003
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.16,
+   "contact_s": 3.205
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 14.43,
+   "contact_s": 2.825
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 5.7250000000000005
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 5.505
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 27.01
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 5.005,
+   "contact_s": 1.805
+  },
+  {
+   "fighter": "c_fast.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 27.495
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.34,
+   "contact_s": 1.8
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 7.97
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 11.44,
+   "contact_s": 1.87
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 2.47,
+   "contact_s": 0.36
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 13.945,
+   "contact_s": 4.07
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 11.78,
+   "contact_s": 1.08
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 13.12,
+   "contact_s": 3.87
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 13.265,
+   "contact_s": 2.875
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 15.86,
+   "contact_s": 2.05
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 16.48,
+   "contact_s": 5.6450000000000005
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 20.175
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.075,
+   "contact_s": 2.8850000000000002
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 16.11,
+   "contact_s": 3.5700000000000003
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.0,
+   "contact_s": 2.255
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 14.43,
+   "contact_s": 2.825
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 29.795,
+   "contact_s": 6.0600000000000005
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 5.505
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 27.01
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 5.015,
+   "contact_s": 1.815
+  },
+  {
+   "fighter": "d_pushthrough.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 27.495
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 25.285
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "rookie-starter",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 13.07
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 7.485
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "rookie-starter",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 18.51,
+   "contact_s": 3.8000000000000003
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 13.69
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-default",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 14.025,
+   "contact_s": 1.87
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 15.355
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-default",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.285,
+   "contact_s": 2.125
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 15.135,
+   "contact_s": 4.075
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-fast",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 17.95
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 27.39,
+   "contact_s": 4.655
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "kit-fast",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 12.44,
+   "contact_s": 2.98
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 10.74,
+   "contact_s": 1.905
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": 1,
+   "reason": "ringout",
+   "elapsed": 23.86,
+   "contact_s": 5.53
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": 0,
+   "reason": "ringout",
+   "elapsed": 10.5,
+   "contact_s": 3.865
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "alpha+pressure",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 6.965
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 27.900000000000002
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "hold",
+   "seed": 1,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 24.495
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 0,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 6.640000000000001
+  },
+  {
+   "fighter": "e_flank.onnx",
+   "opponent": "hold",
+   "seed": 2,
+   "side": 1,
+   "radius": 0.5,
+   "winner": null,
+   "reason": "timeout",
+   "elapsed": 30.0,
+   "contact_s": 27.615000000000002
+  }
+ ]
+}
