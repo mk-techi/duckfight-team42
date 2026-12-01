@@ -22,10 +22,20 @@ Held-out seeds 101–105, 30 s bouts, nine opponents, both starting sides. Same 
 | Bouts where it fell | 25 | 18 |
 | Head-to-head, Team 42 against the starter (W-L-D) | 2-3-5 | |
 
+| 1 m ring, 90 bouts per fighter | Team 42 | Kit starter |
+|---|---|---|
+| Wins | 13 (14%) | 2 (2%) |
+| Losses | 13 (14%) | 1 (1%) |
+| Draws | 64 | 87 |
+| Wins minus losses | 0 | +1 |
+| Bouts where it fell | 36 | 15 |
+| Head-to-head, Team 42 against the starter (W-L-D) | 1-1-8 | |
+
 On the 0.5 m ring we win about three times as many bouts as the kit starter against the same pool (29 against 9),
 mostly by turning draws into wins against the organiser's built-in tactics. The price: we also lose more bouts
-(21 against 15) and fall more often (25 against 18). **Head-to-head against the starter the result is level**
-(2-3-5 here, 4-3-1 on the design seeds). The 1 m ring evaluation was still running when this was pushed.
+(21 against 15) and fall more often (25 against 18). On the 1 m ring our fighter is more decisive but not better:
+13 wins and 13 losses, where the starter draws 87 bouts out of 90, and we fall in 36 bouts against 15.
+**Head-to-head against the starter the result is level** on both rings (2-3-5 and 1-1-8; 4-3-1 on the design seeds).
 
 ## How we worked
 
@@ -137,7 +147,32 @@ Radius 0.5 m, 30 s bouts, seeds [101, 102, 103, 104, 105], both starting sides.
 
 ### Practice ring (1 m)
 
-_Evaluation still running when this was pushed._
+Radius 1.0 m, 30 s bouts, seeds [101, 102, 103, 104, 105], both starting sides.
+
+| Opponent | team42-fighter W-L-D | rookie-starter W-L-D |
+|---|---|---|
+| rookie-starter | 1-1-8 | 0-0-10 |
+| kit-default | 1-2-7 | 2-0-8 |
+| kit-fast | 3-1-6 | 0-1-9 |
+| alpha+pressure | 1-1-8 | 0-0-10 |
+| alpha+counter | 1-4-5 | 0-0-10 |
+| alpha+chase | 2-2-6 | 0-0-10 |
+| velstand+pressure | 0-0-10 | 0-0-10 |
+| velstand+counter | 4-2-4 | 0-0-10 |
+| hold | 0-0-10 | 0-0-10 |
+| **Total** | **13-13-64** | **2-1-87** |
+| Win rate | 14% | 2% |
+| Loss rate | 14% | 1% |
+| Bouts where it fell | 36/90 | 15/90 |
+
+Reading the tables:
+
+- Against the five opponents driven by the organiser's built-in tactics, on the 0.5 m ring, we score 21-15-14 and
+  the starter 0-2-48. This is where our extra wins come from.
+- Against the three sumo fighters built with the kit (`rookie-starter`, `kit-default`, `kit-fast`), the closest
+  thing we have to tournament opponents, we score 8-6-16 and the starter 9-3-18: **no advantage there**.
+- Against the motionless duck the starter loses all 10 bouts on the 0.5 m ring; we draw all 10, on both rings.
+- On the 1 m ring most bouts end in a draw for every fighter.
 
 Raw bouts: `results/heldout_r0.5.json`, `results/heldout_r1.0.json`.
 
@@ -190,7 +225,8 @@ What we learned from the failures:
 - **No learning in the loop.** The walker is frozen and the tactical layer is hand-designed from measurements,
   not trained. There was no GPU sumo environment in the kit and one day was too short to build one.
 - **We cannot finish a fallen opponent.** Against a duck that simply holds its stance we never won a bout.
-- **Falls still decide many bouts**, and we have no recovery once down: we only avoid sliding out.
+- **Falls still decide many bouts**, and we have no recovery once down: we only avoid sliding out. Walking at 0.6
+  makes us fall more often than the starter (25 against 18 bouts on the 0.5 m ring, 36 against 15 on the 1 m ring).
 - **Sideways shoves beat us** when we are spinning on the spot next to the opponent.
 - **Laptop-scale evidence.** Scores come from our machine with the kit's pinned dependencies; official results
   depend on the organiser's runner, ring size and rules.
@@ -215,7 +251,7 @@ $RUN report.py results/heldout_r0.5.json                # the tables above
 $RUN trace_cmd.py policies/team42-fighter.onnx rookie-starter --seed 101   # one bout, step by step
 ```
 
-180 bouts take about 6 minutes on 2 CPU cores. No GPU is needed.
+180 bouts take 7 to 9 minutes on 2 CPU cores. No GPU is needed.
 
 ## 8. Files
 
@@ -252,7 +288,7 @@ Opponent files and tactics: rookie-starter, kit-default, kit-fast, alpha_walking
   velstand (pressure, counter), hold
 Design seeds: 1-6
 Separate test seeds: 101-105
-Test wins / losses / draws / faults / voids: 0.5 m: 29 / 21 / 40 / 0 / 0
+Test wins / losses / draws / faults / voids: 0.5 m: 29 / 21 / 40 / 0 / 0; 1 m: 13 / 13 / 64 / 0 / 0
 Computer / Python / MuJoCo / ONNX Runtime versions: Linux x86_64 cloud VM, 2 CPU cores (no GPU) / Python 3.12.3 / MuJoCo 3.10.0 / ONNX Runtime 1.24.4 / NumPy 2.4.1
 ```
 
