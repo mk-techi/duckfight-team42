@@ -1,6 +1,7 @@
 """Evaluate fighters against a pool of opponents, both starting sides, several seeds."""
 import argparse
 import json
+import os
 import sys
 import time
 from multiprocessing import Pool
@@ -92,10 +93,11 @@ if __name__ == "__main__":
     ap.add_argument("--radius", type=float, default=0.5)
     ap.add_argument("--time-limit", type=float, default=30.0)
     ap.add_argument("--output", type=Path)
+    ap.add_argument("--workers", type=int, default=os.cpu_count() or 2, help="parallel bouts (default: all CPU cores)")
     a = ap.parse_args()
     names = list(opponent_pool()) if a.opponents == ["all"] else a.opponents
     t = time.time()
-    rows = run([f.resolve() for f in a.fighters], names, a.seeds, a.radius, a.time_limit)
+    rows = run([f.resolve() for f in a.fighters], names, a.seeds, a.radius, a.time_limit, workers=a.workers)
     print(table(rows))
     print(f"{len(rows)} bouts in {time.time()-t:.0f}s", file=sys.stderr)
     if a.output:
