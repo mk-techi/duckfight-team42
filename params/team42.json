@@ -1,0 +1,16 @@
+{
+  "speed": 0.6,
+  "turn_gain": 3.0,
+  "turn_limit": 2.0,
+  "alignment_floor": 0.6,
+  "edge_margin": 0.10,
+  "push_slack": 0.0,
+  "turn_in_place": 2.5,
+  "cone": 0.6,
+  "brake_room": 0.18,
+  "push_floor": 0.05,
+  "push_dist": 0.22,
+  "down_up": 0.5,
+  "down_mode": "stand",
+  "self_down_gz": -0.5
+}
